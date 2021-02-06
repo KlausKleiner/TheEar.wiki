@@ -1,13 +1,16 @@
-
+# App - General
 ## What kind of App?
-[The Case for Mobile Web Apps](https://medium.com/better-programming/the-case-for-the-mobile-web-app-db7ce1d6c38b)
-[Wikipedia: Progressive Web App](https://de.wikipedia.org/wiki/Progressive_Web_App)
+- [The Case for Mobile Web Apps](https://medium.com/better-programming/the-case-for-the-mobile-web-app-db7ce1d6c38b)
+- [Wikipedia: Progressive Web App](https://de.wikipedia.org/wiki/Progressive_Web_App)
 
 
+***
+# Audio Processing
 ## Similar Apps to get code inspiration
-[Web Audio tuner](https://npwi.com/npwiAccount/courses/assignments/course8/pitch/)
-[Pitch Detect - Code](https://github.com/cwilso/PitchDetect)
-[Pitch Detect - Demo](https://webaudiodemos.appspot.com/pitchdetect/)
+- [Web Audio tuner](https://npwi.com/npwiAccount/courses/assignments/course8/pitch/)
+- [Pitch Detect - Code](https://github.com/cwilso/PitchDetect)
+- [Pitch Detect - Demo](https://webaudiodemos.appspot.com/pitchdetect/)
+
 
 ## More Code for Audio Processing
 [Web Audio API Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
@@ -21,6 +24,8 @@
 Camera and Microphone work in a similar way:
 `navigator.mediaDevices.getUserMedia(constraints)`
 
+***
+# Other Problems
 ## Store User Progress
 [Offline storage for PWAs](https://blog.logrocket.com/offline-storage-for-pwas/)
 Use `IndexedDB`?
