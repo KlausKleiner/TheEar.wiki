@@ -13,19 +13,21 @@
 
 
 ## More Code for Audio Processing
-[Web Audio API Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
-[Web Audio API Specification](https://www.w3.org/TR/webaudio/)
-[Pitch Detection](https://ml5js.org/reference/api-PitchDetection/)
-[Using Fourier Transforms with the Web Audio API](https://www.sitepoint.com/using-fourier-transforms-web-audio-api/)
+- [Web Audio API Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+- [Web Audio API Specification](https://www.w3.org/TR/webaudio/)
+- [Pitch Detection](https://ml5js.org/reference/api-PitchDetection/)
+- [Using Fourier Transforms with the Web Audio API](https://www.sitepoint.com/using-fourier-transforms-web-audio-api/)
 
 
 ## Access Microphone:
-[How to Access the Camera in a PWA](https://www.simicart.com/blog/pwa-camera-access/)
+- [How to Access the Camera in a PWA](https://www.simicart.com/blog/pwa-camera-access/)
+
 Camera and Microphone work in a similar way:
 `navigator.mediaDevices.getUserMedia(constraints)`
 
 ***
 # Other Problems
 ## Store User Progress
-[Offline storage for PWAs](https://blog.logrocket.com/offline-storage-for-pwas/)
+- [Offline storage for PWAs](https://blog.logrocket.com/offline-storage-for-pwas/)
+
 Use `IndexedDB`?
