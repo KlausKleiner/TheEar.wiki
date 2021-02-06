@@ -17,6 +17,8 @@
 - [Web Audio API Specification](https://www.w3.org/TR/webaudio/)
 - [Pitch Detection](https://ml5js.org/reference/api-PitchDetection/)
 - [Using Fourier Transforms with the Web Audio API](https://www.sitepoint.com/using-fourier-transforms-web-audio-api/)
+- [Fourier Transform Guitar Tuner in Python](https://www.chciken.com/digital/signal/processing/2020/05/13/guitar-tuner.html)
+- [Artificial Intelligence Ukulele Tuner in JavaScript](https://www.youtube.com/watch?v=F1OkDTUkKFo)
 
 
 ## Access Microphone:
