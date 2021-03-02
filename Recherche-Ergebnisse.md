@@ -3,7 +3,10 @@
 - [The Case for Mobile Web Apps](https://medium.com/better-programming/the-case-for-the-mobile-web-app-db7ce1d6c38b)
 - [Wikipedia: Progressive Web App](https://de.wikipedia.org/wiki/Progressive_Web_App)
 
-
+## Web Development?
+- [Web Dev Simplified](https://www.youtube.com/channel/UCFbNIlppjAuEX4znoulh0Cw)
+- [Front End Dev](https://www.youtube.com/user/TheDeepForces)
+- [HTML Bibliothek](https://marksheet.io/)
 ***
 # Audio Processing
 ## Similar Apps to get code inspiration
@@ -19,6 +22,9 @@
 - [Pitch Detection](https://ml5js.org/reference/api-PitchDetection/) together with an application example, i.e. an [AI ukulele tuner written in JavaScript](https://www.youtube.com/watch?v=F1OkDTUkKFo)
 - [Using Fourier Transforms with the Web Audio API](https://www.sitepoint.com/using-fourier-transforms-web-audio-api/)
 - [Fourier Transform Guitar Tuner in Python](https://www.chciken.com/digital/signal/processing/2020/05/13/guitar-tuner.html)
+- [FFT Visualization w JS](https://www.youtube.com/watch?v=2O3nm0Nvbi4&vl=de)
+- [FFT Data Science Python](https://towardsdatascience.com/understanding-audio-data-fourier-transform-fft-spectrogram-and-speech-recognition-a4072d228520)
+- [FFT Js](https://gist.github.com/corbanbrook/4ef7ce98fe4453d754cd7e4a341d6e5b)
 
 
 ## Access Microphone:
