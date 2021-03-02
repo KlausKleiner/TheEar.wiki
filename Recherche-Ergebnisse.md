@@ -37,4 +37,4 @@ Use `IndexedDB`?
 
 ***
 # Git
-- https://git-scm.com/docs/gittutorial
+- [Git tutorial](https://git-scm.com/docs/gittutorial)
